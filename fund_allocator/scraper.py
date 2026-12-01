@@ -290,6 +290,11 @@ def find_matching_links(html: str, base_url: str, pattern: str, fallback: bool =
                 matched.append(href)
         elif is_pdf:
             other.append(href)
+    if not matched:  # Next.js-style pages keep their links in embedded JSON, not <a> tags (Ashburton)
+        data = html.replace('\\"', '"').replace("\\/", "/")
+        for m in re.finditer(r"""["']((?:https?:)?/[^"'\s<>]+?\.pdf)["']""", data, re.IGNORECASE):
+            if regex.search(m.group(1)):
+                matched.append(urljoin(base_url, m.group(1)))
     seen: set[str] = set()
     return [u for u in (matched or (other if fallback else [])) if not (u in seen or seen.add(u))]
 

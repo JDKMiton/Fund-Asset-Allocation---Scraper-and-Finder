@@ -1797,3 +1797,459 @@ funds:
   page: https://www.fundrock.com/apex-fund-managers-guernsey-limited/forms-documents/
   link_match: mitonoptimal-international-managed-flex-a-usd-[^/]*[.]pdf
   note: Re-added by the owner on 10 Nov 2026 (removed Oct 2026 as 'sourced in-house'). MitonOptimal International Managed Flexible Fund IC Limited (Guernsey; Apex Fund Managers Guernsey, ex IP Fund Managers Guernsey), A USD. MDD linked from Fundrock's Apex Guernsey forms page; the file name changes month to month.
+- name: Fidelity Funds America Fund
+  fund_manager: Fidelity International
+  fund_folder: Fidelity Funds America Fund
+  isin: LU0251131958
+  url: https://fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.LU0251131958.pdf
+  note: Fidelity Funds (LU) A-ACC-USD; monthly fact sheet (bare host, mf.en.xx prefix). Morningstar F0GBR06WSF.
+  doc_names:
+  - Fidelity Funds America Fund
+- name: Fidelity Funds Euro 50 Index Fund
+  fund_manager: Fidelity International
+  fund_folder: Fidelity Funds Euro 50 Index Fund
+  isin: LU0261952682
+  url: https://fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.LU0261952682.pdf
+  note: Morningstar FOGBR05KLQ.
+  doc_names:
+  - Fidelity Funds Euro 50 Index Fund
+- name: Fidelity Funds World Fund
+  fund_manager: Fidelity International
+  fund_folder: Fidelity Funds World Fund
+  isin: LU1084165486
+  url: https://fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.LU1084165486.pdf
+  note: Morningstar F00000TVF4.
+  doc_names:
+  - Fidelity Funds World Fund
+- name: OMGB Fidelity European Growth EUR
+  fund_manager: Fidelity International
+  fund_folder: OMGB Fidelity European Growth EUR
+  isin: LU0048578792
+  url: https://fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.LU0048578792.pdf
+  note: Alpha International Life (Guernsey) mirror of Fidelity Funds European Growth Fund; sheet is class A-EUR (A-ACC-EUR is LU0296857971). Morningstar F000003XNV.
+  doc_names:
+  - Fidelity Funds European Growth Fund
+- name: OMGB Fidelity Pacific USD
+  fund_manager: Fidelity International
+  fund_folder: OMGB Fidelity Pacific USD
+  isin: LU0049112450
+  url: https://fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.LU0049112450.pdf
+  note: Alpha International Life (Guernsey) mirror of Fidelity Funds Pacific Fund; sheet is class A-USD. Morningstar F000003XNW.
+  doc_names:
+  - Fidelity Funds Pacific Fund
+- name: Templeton Global Total Return Fund
+  fund_manager: Franklin Templeton (Brandywine)
+  fund_folder: Templeton Global Total Return Fund
+  isin: LU0170475312
+  url: https://www.franklintempleton.co.za/download/en-za/factsheet/2062f5e3-3528-4ebe-9883-9767a385f590/Factsheet-TempletonGlobalTotalReturnFund-A(acc)USD-4819-Z-FF-ZA-en-GB.PDF
+  note: FTIF A (acc) USD; monthly ZA edition MDD (fixed document id). Morningstar F0GBR04HRT.
+  doc_names:
+  - Templeton Global Total Return Fund
+- name: OMGB Templeton Asian Growth USD
+  fund_manager: Franklin Templeton (Brandywine)
+  fund_folder: OMGB Templeton Asian Growth USD
+  isin: LU0128522157
+  url: https://www.franklintempleton.co.za/download/en-za/factsheet/fa938e94-230b-4e37-8c4a-5ea51fd56f6e/Factsheet-TempletonAsianGrowthFund-A(acc)USD-267-Z-FF-ZA-en-GB.PDF
+  note: Alpha International Life (Guernsey) mirror of FTIF Templeton Asian Growth Fund; sheet is A (acc) USD ZA MDD. Morningstar F00000LJ5S.
+  doc_names:
+  - Templeton Asian Growth Fund
+- name: Credo Global Equity Fund
+  fund_manager: Credo
+  fund_folder: Credo Global Equity Fund
+  isin: IE00BDFZR877
+  urls:
+  - https://www.credogroup.com/content/factsheet/globalequity-mdd-{yyyy}{mm}.pdf
+  note: Irish ICAV, one MDD for all classes (GBP A Retail IE00BDFZR877, GBP A Inst IE00BDFZR984, USD B Retail IE00BDFZRB04, USD B Inst IE00BDFZRC11). Morningstar F00000YYHX.
+  doc_names:
+  - Credo Global Equity Fund
+- name: PSG Global Flexible Fund (USD)
+  fund_manager: PSG
+  fund_folder: PSG Global Flexible Fund (USD)
+  isin: MT7000013108
+  url: https://download.psg.co.za/files/asset-management/fund-fact-sheets/PSG-Global-Flexible-Sub-Fund-Class-B.pdf
+  note: Morningstar F00000W3TJ.
+  doc_names:
+  - PSG Global Flexible Sub-Fund
+- name: BlackRock Global Funds Global Allocation Fund
+  fund_manager: BlackRock
+  fund_folder: BlackRock Global Funds Global Allocation Fund
+  isin: LU0329592538
+  urls:
+  - https://www.blackrock.com/gls-download/literature/fact-sheet/bgf-global-allocation-fund-class-d2-usd-factsheet-lu0329592538-gb-en-individual.pdf
+  - https://www.ishares.com/gls-download/literature/fact-sheet/bgf-global-allocation-fund-class-d2-usd-factsheet-lu0329592538-gb-en-individual.pdf
+  note: BlackRock Global Funds Global Allocation Fund Class D2 USD; monthly BlackRock fact sheet. Morningstar F0000020S1.
+- name: OMGB BlackRock Global Allocation EUR
+  fund_manager: BlackRock
+  fund_folder: OMGB BlackRock Global Allocation EUR
+  isin: LU0212925753
+  url: https://www.blackrock.com/gls-download/literature/fact-sheet/bgf-global-allocation-fund-class-a2-hedged-eur-factsheet-lu0212925753-gb-en-individual.pdf
+  note: Alpha International Life (Guernsey) EUR mirror fund of BGF Global Allocation Fund; sheet is the underlying's Class A2 Hedged EUR (class unconfirmed, see HANDOVER). Morningstar F00000MFKO.
+  doc_names:
+  - BGF Global Allocation Fund
+- name: BlackRock Corporate Bond 1-10 Year Fund
+  fund_manager: BlackRock
+  fund_folder: BlackRock Corporate Bond 1-10 Year Fund
+  isin: GB00B3X6GL85
+  url: https://www.blackrock.com/gls-download/literature/fact-sheet/blackrock-corporate-bond-1-to-10-year-fund-class-a-accu-gbp-factsheet-gb00b3x6gl85-gb-en-individual.pdf
+  note: BlackRock Corporate Bond 1 to 10 Year Fund Class A Acc GBP (UK OEIC); monthly BlackRock fact sheet. Morningstar F00000JWG3.
+  doc_names:
+  - BlackRock Corporate Bond 1 to 10 Year Fund
+- name: iShares Index Linked Gilt Index Fund (UK)
+  fund_manager: BlackRock
+  fund_folder: iShares Index Linked Gilt Index Fund (UK)
+  isin: GB00BPFJDG30
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/ishares-index-linked-gilt-index-fund-uk-class-h-accu-gbp-factsheet-gb00bpfjdg30-gb-en-individual.pdf
+  note: iShares Index Linked Gilt Index Fund (UK) Class H Acc GBP; monthly fact sheet. Other class on ishares.com is S Dist GB00BV4B0B62. The Morningstar ID VAUSA0NJQG is a life sub-account wrapper. Morningstar VAUSA0NJQG.
+  doc_names:
+  - iShares Index Linked Gilt Index Fund (UK)
+- name: iShares USD Treasury Bond 7-10yr UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares USD Treasury Bond 7-10yr UCITS ETF
+  isin: IE00B3VWN518
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/csbgu0-ishares-treasury-bond-7-10yr-ucits-etf-usd-acc-fund-fact-sheet-en-gb.pdf
+  note: CBU0, iShares VII plc, USD (Acc); monthly fact sheet. The UK product page is 253745 (slug usd-government-bond-710-ucits-etf-acc). Morningstar F000003WP8.
+  doc_names:
+  - iShares $ Treasury Bond 7-10yr UCITS ETF
+- name: iShares Core UK Gilts UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares Core UK Gilts UCITS ETF
+  isin: IE00B1FZSB30
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/iglt-ishares-core-uk-gilts-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: IGLT GBP (Dist); monthly fact sheet. Morningstar F0000001VB.
+  doc_names:
+  - iShares Core UK Gilts UCITS ETF
+- name: iShares Edge MSCI World Value Factor UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares Edge MSCI World Value Factor UCITS ETF
+  isin: IE00BP3QZB59
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/iwvl-ishares-edge-msci-world-value-factor-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: IWVL USD (Acc); monthly fact sheet. Morningstar F00000UJ69.
+  doc_names:
+  - iShares Edge MSCI World Value Factor UCITS ETF
+- name: iShares Global Inflation Linked Govt Bond UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares Global Inflation Linked Govt Bond UCITS ETF
+  isin: IE00B3B8PX14
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/igil-ishares-global-inflation-linked-govt-bond-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: IGIL USD (Acc); monthly fact sheet. Morningstar F0000024AI.
+  doc_names:
+  - iShares Global Inflation Linked Govt Bond UCITS ETF
+- name: iShares MSCI United Kingdom Small-Cap ETF
+  fund_manager: BlackRock
+  fund_folder: iShares MSCI United Kingdom Small-Cap ETF
+  isin: US46429B4164
+  url: https://www.ishares.com/us/literature/fact-sheet/ewus-ishares-msci-united-kingdom-small-cap-etf-fund-fact-sheet-en-us.pdf
+  frequency: quarterly
+  note: US ETF EWUS; iShares US fact sheets are quarterly. Morningstar F00000NFMS.
+  doc_names:
+  - iShares MSCI United Kingdom Small-Cap ETF
+- name: iShares STOXX World Equity Multifactor UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares STOXX World Equity Multifactor UCITS ETF
+  isin: IE00BZ0PKT83
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/ifsw-ishares-stoxx-world-equity-multifactor-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: IFSW USD (Acc), formerly Edge MSCI World Multifactor; monthly fact sheet. The UK product page 287342 links the EUR Hedged class IS07 (IE00BYXPXK00); do not use it. Morningstar F00000WA1Q.
+  doc_names:
+  - iShares STOXX World Equity Multifactor UCITS ETF
+- name: iShares UK Property UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares UK Property UCITS ETF
+  isin: IE00B1TXLS18
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/iukp-ishares-uk-property-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: IUKP GBP (Dist); monthly fact sheet. Morningstar F000000GL4.
+  doc_names:
+  - iShares UK Property UCITS ETF
+- name: iShares GBP Index-Linked Gilts UCITS ETF
+  fund_manager: BlackRock
+  fund_folder: iShares GBP Index-Linked Gilts UCITS ETF
+  isin: IE00B1FZSD53
+  url: https://www.ishares.com/gls-download/literature/fact-sheet/inxg-ishares-index-linked-gilts-ucits-etf-fund-fact-sheet-en-gb.pdf
+  note: INXG GBP (Dist); monthly fact sheet. The PDF's £ extracts as a replacement character. Morningstar F0000001VC.
+  doc_names:
+  - iShares Index-Linked Gilts UCITS ETF
+- name: Vanguard Emerging Markets Stock Index Fund
+  fund_manager: Vanguard
+  fund_folder: Vanguard Emerging Markets Stock Index Fund
+  isin: IE0031786696
+  url: https://fund-docs.vanguard.com/Emerging_Markets_Stock_Index_Fund_9229_EUR_EN_INT_IRISH_UK.pdf
+  note: Vanguard Emerging Markets Stock Index Fund EUR Acc (port 9229); monthly UK professional fact sheet linked from vanguard.co.uk. Morningstar F00000T1HU.
+  doc_names:
+  - Vanguard Emerging Markets Stock Index Fund EUR Acc
+- name: Vanguard Global Stock Index Fund
+  fund_manager: Vanguard
+  fund_folder: Vanguard Global Stock Index Fund
+  isin: IE00BFPM9N11
+  url: https://fund-docs.vanguard.com/Global_Stock_Index_Fund_9179_EUR_EN_INT_IRISH_UK.pdf
+  note: Vanguard Global Stock Index Fund Institutional Plus EUR Acc (port 9179); monthly UK professional fact sheet. Morningstar F00000S7J6.
+  doc_names:
+  - Vanguard Global Stock Index Fund Institutional Plus EUR Acc
+- name: Vanguard Global Bond Index Fund
+  fund_manager: Vanguard
+  fund_folder: Vanguard Global Bond Index Fund
+  isin: IE00BN6QDH02
+  url: https://fund-docs.vanguard.com/Global_Bond_Index_Fund_9468_EUR_EN_INT_IRISH_UK.pdf
+  note: Vanguard Global Bond Index Fund EUR Hedged Dist (port 9468); monthly UK professional fact sheet. Morningstar F000016D8Q.
+  doc_names:
+  - Vanguard Global Bond Index Fund EUR Hedged Dist
+- name: Amplify SCI Flexible Equity Fund
+  fund_manager: Abax
+  fund_folder: Amplify SCI Flexible Equity Fund
+  isin: ZAE000121638
+  sanlam_fund: Amplify SCI Flexible Equity Fund B4
+  note: Morningstar F000002S0V.
+- name: Satrix Value Equity ETF
+  fund_manager: Satrix
+  fund_folder: Satrix Value Equity ETF
+  isin: ZAE000318325
+  url: https://satrix.co.za/fund/mdd/STXVEQ
+  note: Morningstar F00001F64M.
+- name: OMGB Sanlam Global Best Ideas USD
+  fund_manager: Denker Capital
+  fund_folder: OMGB Sanlam Global Best Ideas USD
+  isin: IE00B193PW34
+  url: https://www.denkercapital.com/wp-content/uploads/Denker-Global-Equity.pdf
+  note: OMGB mirror (Alpha International Life, Guernsey) of the Sanlam Global Best Ideas Fund, now Denker Global Equity Fund (Sanlam Universal Funds plc). Morningstar F00000LJ5Y.
+  doc_names:
+  - Denker Global Equity Fund
+- name: OMGB World Equity USD
+  fund_manager: Jupiter Merian Fund Management
+  fund_folder: OMGB World Equity USD
+  isin: IE00B42HMS87
+  url: https://dms-api.jupiteram.instinctcentral.io/documents/permalink?group.name=Factsheet&systemMetadata=%7B%22shareClassIds%22:%5B%22IE00B42HMS87%22%5D%7D&metadata=%7B%22documentLanguage%22:%22en-GB%22%2C%22jurisdiction%22:%5B%22UK%22%5D%2C%22investorType%22:%5B%22Professional%22%5D%7D
+  urls:
+  - https://www.discovery.co.za/invest-public/ws/documvest-factsheet/download/IE00B42HMS87
+  note: OMGB mirror (Alpha International Life, Guernsey) of Jupiter Merian World Equity Fund. Morningstar F0000008MC.
+  doc_names:
+  - Jupiter Merian World Equity Fund
+- name: Janus Henderson Global Sustainable Equity Fund
+  fund_manager: Janus Henderson Investors
+  fund_folder: Janus Henderson Global Sustainable Equity Fund
+  isin: GB00BJ0LFS89
+  urls:
+  - https://cdn.janushenderson.com/webdocs/NPOCGK_GB00BJ0LFS89_MAR191_M_{dd}{mm}{yyyy}_XX(EN-GB).pdf
+  - https://cdn.janushenderson.com/webdocs/NPOCGK_GB00BJ0LFS89_MAR191_M_{bdd}{mm}{yyyy}_XX(EN-GB).pdf
+  note: UK OEIC, E Inc GBP monthly fact sheet; Janus Henderson keeps only the latest month online. Morningstar F000013LA6.
+- name: Janus Henderson Multi-Asset Absolute Return Fund
+  fund_manager: Janus Henderson Investors
+  fund_folder: Janus Henderson Multi-Asset Absolute Return Fund
+  isin: GB00B02W2291
+  urls:
+  - https://cdn.janushenderson.com/webdocs/GABRCV_GB00B02W2291_MAR191_M_{dd}{mm}{yyyy}_XX(EN-GB).pdf
+  - https://cdn.janushenderson.com/webdocs/GABRCV_GB00B02W2291_MAR191_M_{bdd}{mm}{yyyy}_XX(EN-GB).pdf
+  note: 'UK OEIC; A Acc GBP sheet. Also held: I Acc GB00B8113P38 and A Acc EUR Hedged (ISIN not found). Only the latest month stays online. Morningstar F0GBR056TX, F00000MX0S, F00000ONHX.'
+- name: Jupiter Strategic Bond Fund
+  fund_manager: Jupiter Merian Fund Management
+  fund_folder: Jupiter Strategic Bond Fund
+  isin: GB00B2RBCS16
+  url: https://dms-api.jupiteram.instinctcentral.io/documents/permalink?group.name=Factsheet&systemMetadata=%7B%22shareClassIds%22:%5B%22GB00B2RBCS16%22%5D%7D&metadata=%7B%22documentLanguage%22:%22en-GB%22%2C%22jurisdiction%22:%5B%22UK%22%5D%2C%22investorType%22:%5B%22Professional%22%5D%7D
+  note: UK unit trust; Jupiter's permalink serves the current fund fact sheet (one sheet lists all classes). Morningstar F000001W86.
+- name: M&G Global Equity Fund
+  fund_manager: M & G
+  fund_folder: M&G Global Equity Fund
+  isin: IE00BYQDDB24
+  mandg_fund: M&G Global Equity Fund
+  note: M&G's Irish (USD) Global Equity Fund, B class; fact sheet/MDD from mandg.co.za (one sheet). Morningstar F00000Z264.
+- name: Nedgroup Investments MultiFunds Balanced Fund (GBP)
+  fund_manager: Nedgroup
+  fund_folder: Nedgroup Investments MultiFunds Balanced Fund (GBP)
+  isin: IE00B57XK066
+  urls:
+  - https://www.nedgroupinvestments.com/content/dam/NGISingleSiteContent/other/pdfs/factsheets/{yyyymm}/Nedgroup%20Investments%20Balanced%20MultiFund%20A%20GBP.pdf
+  note: Nedgroup Investments MultiFunds plc (Irish), Class A GBP (partially hedged); dated folder under "other" (the international site), not "south-africa". Morningstar F00000NOR8.
+  doc_names:
+  - Nedgroup Investments Balanced MultiFund
+- name: Ninety One GSF Asia Pacific Equity Opportunities Fund
+  fund_manager: Ninety One
+  fund_folder: Ninety One GSF Asia Pacific Equity Opportunities Fund
+  isin: LU0633059448
+  urls:
+  - https://ninetyone.com/-/media/documents/factsheet/91-gsf-asia-pacific-equity-opportunities-fund-i-usd-factsheet-en.pdf
+  - https://ninetyone.com/-/media/documents/factsheet/91-gsf-asia-pacific-equity-opportunities-fund-a-usd-factsheet-en.pdf
+  browser: true
+  note: 'Morningstar F00000MIRJ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  doc_names:
+  - Asia Pacific Equity Opportunities Fund
+- name: Ninety One GSF Global Gold Fund
+  fund_manager: Ninety One
+  fund_folder: Ninety One GSF Global Gold Fund
+  isin: LU0345780448
+  urls:
+  - https://ninetyone.com/-/media/documents/factsheet/91-gsf-global-gold-fund-i-usd-factsheet-en.pdf
+  - https://ninetyone.com/-/media/documents/factsheet/91-gsf-global-gold-fund-a-usd-factsheet-en.pdf
+  browser: true
+  note: 'Morningstar F000000LJQ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  doc_names:
+  - Global Gold Fund
+- name: Ninety One GSF Target Return Bond Fund
+  fund_manager: Ninety One
+  fund_folder: Ninety One GSF Target Return Bond Fund
+  isin: LU0345761810
+  url: https://ninetyone.com/-/media/documents/factsheet/91-gsf-target-return-bond-fund-a-usd-factsheet-en.pdf
+  browser: true
+  note: 'Morningstar FOGBR05JYO. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  doc_names:
+  - Target Return Bond Fund
+- name: Sarasin Food & Agriculture Opportunities Fund (AgriSar)
+  fund_manager: Sarasin & Partners
+  fund_folder: Sarasin Food & Agriculture Opportunities Fund (AgriSar)
+  isin: GB00B2Q8L643
+  url: https://documents.feprecisionplus.com/factsheet/sar/fs/factsheet---sarasin-food-and-agriculture-opportunities-a-acc_gb00b2q8l643rb.pdf
+  note: UK OEIC; renamed from Sarasin AgriSar Fund on 16 June 2014 (the sheet says so). FE fundinfo link from Sarasin's fund page. Morningstar F00000O166.
+  doc_names:
+  - Sarasin Food & Agriculture Opportunities
+- name: Sarasin IE Multi Asset Defensive (GBP)
+  fund_manager: Sarasin & Partners
+  fund_folder: Sarasin IE Multi Asset Defensive (GBP)
+  isin: IE00B7TZ5Q55
+  url: https://documents.feprecisionplus.com/factsheet/sar/fs/factsheet---sarasin-ie-multi-asset-defensive-gbp-p-acc_ie00b7tz5q55rb.pdf
+  note: Formerly Sarasin IE GlobalSar Income (GBP). Morningstar F00000PCBG.
+- name: Sarasin IE Multi Asset Dynamic (GBP)
+  fund_manager: Sarasin & Partners
+  fund_folder: Sarasin IE Multi Asset Dynamic (GBP)
+  isin: IE00B7WNCB01
+  url: https://documents.feprecisionplus.com/factsheet/sar/fs/factsheet---sarasin-ie-multi-asset-dynamic-gbp-p-acc_ie00b7wncb01rb.pdf
+  note: Morningstar F00000OXH0.
+- name: Sarasin IE Multi Asset Dynamic (USD)
+  fund_manager: Sarasin & Partners
+  fund_folder: Sarasin IE Multi Asset Dynamic (USD)
+  isin: IE00B8BVZ358
+  url: https://documents.feprecisionplus.com/factsheet/sar/fs/factsheet---sarasin-ie-multi-asset-dynamic-usd-p-acc_ie00b8bvz358rb.pdf
+  note: Morningstar F00000P01X.
+- name: Sarasin IE Thematic Global Real Estate Equity
+  fund_manager: Sarasin & Partners
+  fund_folder: Sarasin IE Thematic Global Real Estate Equity
+  isin: IE00B8B69162
+  url: https://documents.feprecisionplus.com/factsheet/sar/fs/factsheet---sarasin-ie-thematic-global-real-estate-equity-gbp-p-acc_ie00b8g43r93rb.pdf
+  note: No F class sheet published; P Acc GBP (IE00B8G43R93) sheet, same portfolio. F class ISIN from Investing.com, unconfirmed. Morningstar F00000OWI2.
+- name: OMGB Sarasin CI Income
+  fund_manager: Sarasin & Partners
+  fund_folder: OMGB Sarasin CI Income
+  note: 'No source until the owner confirms the underlying fund: probably Sarasin IE GlobalSar Income (now Sarasin IE Multi Asset Defensive), the only income fund in Alpha''s Sarasin mirror range. Morningstar e46fe544-f66b-4a6a-ac89-ed3f5fb8c644.'
+- name: Schroder ISF Global Alternative Energy
+  fund_manager: Schroders
+  fund_folder: Schroder ISF Global Alternative Energy
+  isin: LU2191242879
+  url: https://api.schroders.com/document-store/SISF-Global-Alternative-Energy-A1-Acc-FMR-LUEN.pdf
+  month_from: performance_table
+  note: 'A1 Acc USD sheet; also held C Acc USD LU2016063229. The sheet prints no date: month from its discrete-yearly table. Morningstar F000015E18, F000013V4C.'
+  doc_names:
+  - Schroder International Selection Fund Global Alternative Energy
+- name: Schroder ISF Global Recovery
+  fund_manager: Schroders
+  fund_folder: Schroder ISF Global Recovery
+  isin: LU0956908155
+  url: https://api.schroders.com/document-store/SISF-Global-Recovery-A-Acc-FMR-LUEN.pdf
+  month_from: performance_table
+  note: 'A Acc USD sheet; also held C Acc USD LU0956908312. The sheet prints no date: month from its discrete-yearly table. Morningstar F00000QJ1W, F00000QJ1Z.'
+  doc_names:
+  - Schroder International Selection Fund Global Recovery
+- name: Schroder ISF Global Cities
+  fund_manager: Schroders
+  fund_folder: Schroder ISF Global Cities
+  isin: LU0224508670
+  url: https://api.schroders.com/document-store/SISF-Global-Cities-C-Acc-FMR-LUEN.pdf
+  month_from: performance_table
+  note: 'C Acc USD. The sheet prints no date: month from its discrete-yearly table. Morningstar F0GBR064S1.'
+  doc_names:
+  - Schroder International Selection Fund Global Cities
+- name: Ashburton Dollar Asset Management Fund
+  fund_manager: Ashburton
+  fund_folder: Ashburton Dollar Asset Management Fund
+  isin: JE00B5WD1T76
+  page: https://www.ashburtoninvestments.com/za/funds-and-performance/fund-factsheets
+  link_match: DollarAssetManagementFeederFund_D_[A-Za-z]+_\d{4}_.*JE00B5WD1T76\.pdf
+  ignore_robots: true
+  note: D Acc (JE00B5WD1T76); now the Ashburton Dollar Asset Management Feeder Fund. Link from the fact sheet listing's embedded data; /api/ is disallowed in robots.txt (owner override, 1 Dec 2026). Morningstar F00000QHOW.
+  doc_names:
+  - Ashburton Dollar Asset Management Feeder Fund
+- name: OMGB Ashburton Asset Management USD
+  fund_manager: Ashburton
+  fund_folder: OMGB Ashburton Asset Management USD
+  isin: JE00B5WD1T76
+  page: https://www.ashburtoninvestments.com/za/funds-and-performance/fund-factsheets
+  link_match: DollarAssetManagementFeederFund_D_[A-Za-z]+_\d{4}_.*JE00B5WD1T76\.pdf
+  ignore_robots: true
+  note: Alpha International Life (Guernsey) mirror of the Ashburton Dollar Asset Management Feeder Fund; D class sheet (mirror's class not confirmed). Robots override (owner, 1 Dec 2026). Morningstar F000000EJ7.
+  doc_names:
+  - Ashburton Dollar Asset Management Feeder Fund
+- name: OMGB Ashburton Asset Management GBP
+  fund_manager: Ashburton
+  fund_folder: OMGB Ashburton Asset Management GBP
+  isin: JE00B6RNSP45
+  page: https://www.ashburtoninvestments.com/za/funds-and-performance/fund-factsheets
+  link_match: SterlingAssetManagementFeederFund_D_[A-Za-z]+_\d{4}_.*JE00B6RNSP45\.pdf
+  ignore_robots: true
+  note: Alpha International Life (Guernsey) mirror of the Ashburton Sterling Asset Management Feeder Fund (not the Distributing fund); D class sheet (mirror's class not confirmed). Robots override (owner, 1 Dec 2026). Morningstar F000000EJ8.
+  doc_names:
+  - Ashburton Sterling Asset Management Feeder Fund
+- name: OMGB Ashburton Replica Euro Asset Management EUR
+  fund_manager: Ashburton
+  fund_folder: OMGB Ashburton Replica Euro Asset Management EUR
+  isin: JE00B6ZY5471
+  page: https://www.ashburtoninvestments.com/za/funds-and-performance/fund-factsheets
+  link_match: EuroAssetManagementFeederFund_D_[A-Za-z]+_\d{4}_.*JE00B6ZY5471\.pdf
+  ignore_robots: true
+  note: Alpha International Life (Guernsey) mirror of the Ashburton Euro Asset Management Feeder Fund; D class sheet (mirror's class not confirmed). Robots override (owner, 1 Dec 2026). Morningstar F0000026K2.
+  doc_names:
+  - Ashburton Euro Asset Management Feeder Fund
+- name: OMGB Marriott International Real Estate USD
+  fund_manager: Marriott
+  fund_folder: OMGB Marriott International Real Estate USD
+  url: https://www.marriott.co.za/downloads/factsheets/Marriott_International_Real_Estate_Fund_Fact_Sheet.pdf
+  ignore_robots: true
+  note: Alpha International Life (Guernsey) mirror of the Marriott International Real Estate Fund (Marriott International Funds, Ireland). /downloads/ is disallowed in robots.txt (owner override, 1 Dec 2026). Morningstar F00000NGRC. Quarterly sheet (September 2026 on 1 Dec 2026).
+  doc_names:
+  - Marriott International Real Estate Fund
+  frequency: quarterly
+- name: OMG MitonOptimal Special Situations USD
+  fund_manager: MitonOptimal
+  fund_folder: OMG MitonOptimal Special Situations USD
+  note: Owner sources this MitonOptimal fund directly (no download); drop the fact sheet into its fund folder. Morningstar 90b4a334-853c-4ef2-a912-10e8afe12af5.
+- name: OMGB MitonOptimal Global GBP
+  fund_manager: MitonOptimal
+  fund_folder: OMGB MitonOptimal Global GBP
+  note: Owner sources this MitonOptimal fund directly (no download); drop the fact sheet into its fund folder. Morningstar ffe1a03a-2147-4488-89c1-97252564ddc6.
+- name: OMGB MitonOptimal Core Diversified EUR
+  fund_manager: MitonOptimal
+  fund_folder: OMGB MitonOptimal Core Diversified EUR
+  note: Owner sources this MitonOptimal fund directly (no download); drop the fact sheet into its fund folder. Morningstar F000000EJ9.
+- name: OMGB MitonOptimal Core Diversified GBP
+  fund_manager: MitonOptimal
+  fund_folder: OMGB MitonOptimal Core Diversified GBP
+  note: Owner sources this MitonOptimal fund directly (no download); drop the fact sheet into its fund folder. Morningstar F000000EJA.
+- name: OMGB MitonOptimal Core Diversified USD
+  fund_manager: MitonOptimal
+  fund_folder: OMGB MitonOptimal Core Diversified USD
+  note: Owner sources this MitonOptimal fund directly (no download); drop the fact sheet into its fund folder. Morningstar F0000008ML.
+- name: OMGB Emerging Market Bond USD
+  fund_manager: Jupiter Merian Fund Management
+  fund_folder: OMGB Emerging Market Bond USD
+  note: 'No source: the underlying fund closed (Jupiter Emerging Market Debt Fund, closed 20 Jan 2026); listed until the owner or Alpha International confirms what the mirror holds now. Morningstar F0000028GX.'
+- name: OMGB Jupiter Merlin International Balanced EUR
+  fund_manager: Jupiter Merian Fund Management
+  fund_folder: OMGB Jupiter Merlin International Balanced EUR
+  note: 'No source: the underlying fund closed (Jupiter Merlin International Balanced, closed May 2025); listed until the owner or Alpha International confirms what the mirror holds now. Morningstar F00000JXPM.'
+- name: OMGB VAM Mid Cap Growth USD
+  fund_manager: Alquity
+  fund_folder: OMGB VAM Mid Cap Growth USD
+  note: 'No source: the underlying fund closed (Alquity SICAV VAM US SMid Cap Growth, LU0214333063, closed Feb 2026); listed until the owner or Alpha International confirms what the mirror holds now. Morningstar F000000R1S.'
+- name: Pictet CH Precious Metals Fund Physical Gold
+  fund_manager: Pictet
+  fund_folder: Pictet CH Precious Metals Fund Physical Gold
+  note: 'No source: am.pictet.com blocks all automated requests. Classes held: I USD CH0104848269, P USD CH0104850497, R USD (CH0104851461, unverified). Morningstar F00000ITTT, F00000IS6C, F00000IS6G.'
+- name: OMGB Pictet Precious Metals Physical Gold USD
+  fund_manager: Pictet
+  fund_folder: OMGB Pictet Precious Metals Physical Gold USD
+  note: 'No source: mirror of Pictet CH Precious Metals Fund Physical Gold, and am.pictet.com blocks all automated requests. Morningstar F00000H0P2.'
+- name: Invesco Transition Global Income Fund
+  fund_manager: Invesco Capital Management
+  fund_folder: Invesco Transition Global Income Fund
+  note: 'No source: Invesco''s fact sheets sit behind a country and investor-type gate. C EUR Acc LU2708676262. Morningstar F00001HSA4.'
+- name: JPMorgan EUR Liquidity LVNAV Fund
+  fund_manager: JP Morgan
+  fund_folder: JPMorgan EUR Liquidity LVNAV Fund
+  note: 'No source: the fact sheet link (jp.techrules.com, ShareClassId 13668) returns an empty file and its robots.txt bars AI crawlers. C (acc.) LU1873127523. Morningstar F000011KV4.'
+- name: GAM Star Credit Opportunities (GBP)
+  fund_manager: GAM
+  fund_folder: GAM Star Credit Opportunities (GBP)
+  note: 'No source: GAM''s monthly fact sheets are only offered through its document app, not as a public file link (robots override approved 1 Dec 2026 if one is found). Ord GBP Inc IE00B5870639. Morningstar F00000MS9L.'

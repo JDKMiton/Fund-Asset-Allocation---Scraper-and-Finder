@@ -64,6 +64,7 @@ class FundSource:
     frequency: str = "monthly"      # "quarterly": MDDs only for March, June, September and December
     keep_name: bool = False         # don't show the MDD's name in the tracker (e.g. the MDD prints an old name)
     current_name: str | None = None  # owner-confirmed current name, shown in the tracker
+    month_from: str | None = None   # "performance_table": the MDD prints no date; read the month from its discrete-yearly table
     fund_manager: str | None = None  # who manages the money (a third party for Amplify, Nedgroup, ...)
     fund_folder: str | None = None   # the fund's folder inside its manager's folder in the Asset Management share
     extra_urls: list[str] | None = None  # a second document kept beside the MDD (e.g. Coronation's comprehensive sheet)

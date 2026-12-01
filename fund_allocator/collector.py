@@ -159,6 +159,10 @@ def masthead_month(masthead: str, today: date | None = None) -> str | None:
         y, mo, d = int(m.group(3)), int(m.group(2)), int(m.group(1))
         if 1 <= mo <= 12:
             hits.append((y, mo, d == calendar.monthrange(y, mo)[1], False))
+    for m in re.finditer(r"\b(\d{1,2})\.(\d{1,2})\.(\d{2})\b", text):  # Fidelity: "31.10.26"; month-ends only
+        y, mo, d = 2000 + int(m.group(3)), int(m.group(2)), int(m.group(1))
+        if 1 <= mo <= 12 and d == calendar.monthrange(y, mo)[1]:
+            hits.append((y, mo, True, False))
     hits = [h for h in hits if 1 <= h[1] <= 12 and h[0] >= 2000 and (h[0], h[1]) < (today.year, today.month)
             and (h[2] or h[3])]
     if not hits:
@@ -221,6 +225,24 @@ def document_month(text: str, today: date | None = None, filename: str = "",
     if blanked != text:  # prefer dates that aren't issue/inception/ESG dates; use those only if nothing else
         return _month_from_text(blanked, today, filename) or _month_from_text(text, today, filename)
     return _month_from_text(text, today, filename)
+
+
+def performance_table_month(text: str, today: date | None = None) -> str | None:
+    """For sheets that print no date (Schroders' fund reports): the end of the last period in the
+    'Discrete yearly performance' table. The months and the two-digit years print on separate lines:
+    'Oct 16Oct 17 ... Oct 25 / Discrete yearly / - Oct - Oct ... / performance (%) / 17 18 ... 26'
+    means the last period is Oct 25 to Oct 26, so the sheet is for October 2026."""
+    today = today or date.today()
+    at = (text or "").find("Discrete yearly")
+    if at < 0:
+        return None
+    after = text[at:at + 600]
+    months = re.findall(rf"-\s*{_MON}", after, re.I)
+    years = re.findall(r"(?m)^(?:\d{2} +){3,}(\d{2}) *$", after)  # a whole line of two-digit years
+    if not months or not years:
+        return None
+    y, m = 2000 + int(years[0]), MONTHS[months[-1].lower()[:3]]
+    return f"{y} - {m:02d}" if (y, m) < (today.year, today.month) else None
 
 
 def _month_from_text(text: str, today: date, filename: str) -> str | None:
@@ -498,7 +520,10 @@ def _file_mdd(fund: Fund, src: FundSource, pdf: Path, where: str, out_dir: Path,
                      detail="PDF could not be read")
         issues.append(Issue(fund.name, "PDF unreadable", where))
         return None
-    month = document_month(text, filename=Path(where or pdf).name, masthead=info.get("masthead"))
+    if src.month_from == "performance_table":
+        month = performance_table_month(text)
+    else:
+        month = document_month(text, filename=Path(where or pdf).name, masthead=info.get("masthead"))
     if month is None:
         manifest.add(**base, result="rejected", file=_reject(pdf, fund, out_dir, "no date"), detail="no date found")
         issues.append(Issue(fund.name, "Date unreadable", where))

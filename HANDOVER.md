@@ -37,7 +37,7 @@ records what was actually seen for *these* funds and wins.
 | Install on the owner's work PC | `C:\Tools\MDD-Scraper`. Until 20 Oct 2026 it was updated by copying the branch ZIP over it (Replace, keep `.venv`). From 20 Oct the owner was given steps to make it a git clone of this branch: `run_weekly.ps1` then runs `git pull --ff-only` before each run, and reinstalls packages when `requirements.txt` changes. **Pushing to this branch updates the PC at the next weekly run.** Check the top of the weekly log for the pull result. |
 | Scheduled task | "Fund MDD weekly download", Mondays 07:00, runs `scripts\windows\run_weekly.ps1`; set up by `scripts\windows\setup_weekly_task.ps1` |
 | Output folder | `E:\OneDrive - MitonOptimal Portfolio Management (Pty) Ltd\#Webscraper MDDs` (synced by OneDrive) |
-| Fund list | `config/mdd_sources.yaml` (233 funds on 20 Oct 2026: 191, plus 42 added from Linka's folders, all with a source). **This file defines the tracker.** |
+| Fund list | `config/mdd_sources.yaml` (337 funds on 1 Dec 2026, after the 9 Nov (40) and 1 Dec (63) additions). **This file defines the tracker.** |
 | AUM workbook | `AUM_By_Holding_Fund_Model_Portfolio.xlsx`, sheet "Holding Fund Totals". Only fills the "MitonOptimal AUM" column; it does not add or remove funds. |
 | Excluded | `--exclude "^MitonOptimal FR"`: the owner sources the MitonOptimal FR funds directly. |
 | Branch | `claude/fund-location-scraper-kvsmox` on GitHub `JDKMiton/Fund-Asset-Allocation---Scraper-and-Finder` (moved from the personal account JacDK777 on 20 Oct 2026) |
@@ -131,6 +131,7 @@ Name not checked (the PDF has no text layer), No source.
 | 10 Nov 2026 | STANLIB: take the MDDs from STANLIB's literature hub despite its robots.txt (current, where the PPS/Momentum copies are a month behind) for Absolute Plus, Income, Enhanced Multi Style Equity, Multi-Asset Cautious, Multi-Asset Growth, Global Select and USD Currency FoF; the platform copy stays as the backup. |
 | 10 Nov 2026 | Decisions on the 9 Nov funds, one by one: download 1NVEST Global Govt Bond ETF and STANLIB Global Balanced Cautious from STANLIB's literature hubs despite their robots.txt (`ignore_robots: true`, like Marriott); M&G Equity shows the F class (DFM) ISIN; Nedgroup Money Market class R under Nedgroup; Nedgroup Global Property Feeder class B under Resolution Capital; RisCura EM Equity Feeder class B; Curate Global Sustainable Equity shows the R Class USD ISIN (sheet is A AUD); Ninety One Asia Pacific Franchise A Acc USD; Ninety One Global Focused is the Guernsey Premier Funds PCC fund. |
 | 9 Nov 2026 | Added 40 funds (SA unit trusts, ETFs, offshore funds; list in the §10 entry of 9 Nov). Re-added at the owner's request: Foord Flexible FoF, Baillie Gifford Worldwide EM Leading Companies, SCI Ninety One Cautious Managed (ex SIM Inflation Plus, now its own row beside Ninety One Cautious Managed). For ETFs and offshore funds without an SA MDD, the issuer's fact sheet is filed as the MDD. M&G Equity is one row (one sheet covers A, I, B, F); the B class ISIN is shown until the owner says F. Claude may create the missing manager and fund folders, empty. |
+| 1 Dec 2026 | Added 63 funds from the owner's Morningstar list (§10, 1 Dec). Decisions: **OMG/OMGB funds** (Alpha International Life Assurance Company (Guernsey), ex Old Mutual International Guernsey, mirror funds) are tracked under their own names with the **underlying fund's** fact sheet, filed under the underlying manager's folder; the 5 **MitonOptimal** mirrors (Special Situations, Global GBP, Core Diversified EUR/GBP/USD) are listed with no source, as **the owner sources them**; one row per fund where several classes are held (Janus Henderson Multi-Asset Absolute Return, Pictet Physical Gold, Schroder Global Alternative Energy and Global Recovery); Amplify Active Equity and SCI Ninety One Cautious Managed were already tracked; **robots.txt overridden** (`ignore_robots: true`) for Ashburton (4 funds), OMGB Marriott International Real Estate and GAM Star Credit Opportunities; mirrors whose underlying closed (OMGB Emerging Market Bond, Jupiter Merlin International Balanced, VAM Mid Cap Growth) are listed as No source with the closure; OMGB Sarasin CI Income has no source until the owner confirms its underlying; Pictet (2), Invesco Transition Global Income, JPM EUR Liquidity and GAM are No source. Claude created the missing manager and fund folders. |
 | 3 Nov 2026 | Coronation: collect both the short fact sheet (the MDD, posted first) and the comprehensive sheet (kept beside it as `(comprehensive)`, fetched every week). The owner approved choosing South Africa, Personal Investor on Coronation's site. |
 | 19 Oct 2026 | Use Allan Gray's platform copies as a backup for M&G Balanced, Inflation Plus and Global Balanced, despite Allan Gray's robots.txt (`ignore_robots: true` on those three). |
 
@@ -145,7 +146,9 @@ Name not checked (the PDF has no text layer), No source.
     the fund folder; it never counts as the MDD, and isn't saved when it is the month's MDD itself;
   - `isin`, `note`, `doc_names`, `current_name`, `lag_days`, `frequency`, `keep_name`, `fund_manager`, `fund_folder`,
     `fund_path` (the fund folder relative to the share, only where it isn't under `fund_manager`: Curate
-    Global Quality, under Lyrical).
+    Global Quality, under Lyrical);
+  - `month_from: performance_table`: the sheet prints no date, so the month is the end of its "Discrete
+    yearly performance" table (Schroders' Global Alternative Energy, Global Recovery, Global Cities).
 - `fund_allocator/collector.py`: the run, checks, filing, manifest, tracker. `facts.py`: Fund AUM, inception
   and benchmark. `pdfinfo.py`: PDF reading in a worker process with a 120 s limit. `scraper.py`: downloads,
   browser and site APIs.
@@ -266,6 +269,44 @@ Name not checked (the PDF has no text layer), No source.
 - **Baillie Gifford SA:** the quarterly SA MDD prints "Third Quarter 2026" and misdates; use the monthly
   B class fact sheet.
 
+Sources found on 1 Dec 2026 for the 63 funds from the owner's Morningstar list:
+
+- **OMG / OMGB funds:** unit-linked mirror funds of Alpha International Life Assurance Company (Guernsey) Ltd
+  (Old Mutual International Guernsey until Alpha Growth bought it, Dec 2022). No public site or mirror fact
+  sheets; each underlying was identified from Morningstar (strategy provider, objective text, returns). The
+  OMGB name is never printed, so every OMGB row has `doc_names` with the underlying's name.
+- **Fidelity Funds (LU):** `fidelityinternational.com/FILPS/Documents/en/current/mf.en.xx.<ISIN>.pdf` (the
+  `pro.` and `ret.` prefixes answer 403). The masthead date is "31.10.26"; the month reader now takes a
+  dd.mm.yy month-end date (Euro 50 Index misdated as Feb 2024, an index-change date, before that).
+- **Ashburton (Jersey feeder funds):** the fact sheet listing `ashburtoninvestments.com/za/funds-and-performance/fund-factsheets`
+  keeps its links in embedded Next.js data, not `<a>` tags (`/api/assets/<GUID>/<Fund>_<Class>_<Month>_<yyyy>_…_<ISIN>.pdf`);
+  the link finder now also searches embedded data for links matching the fund's pattern. `/api/` is
+  disallowed by robots.txt (owner override). Sterling has a separate **Distributing** fund: the pattern
+  excludes it. The funds are now named "… Asset Management Feeder Fund".
+- **Marriott International Real Estate:** `marriott.co.za/downloads/factsheets/Marriott_International_Real_Estate_Fund_Fact_Sheet.pdf`,
+  quarterly (September on 1 Dec); `/downloads/` disallowed (owner override).
+- **Schroders Global Alternative Energy, Global Recovery, Global Cities:** LUEN document-store sheets print no
+  report date (they misdated as 2025-05, 2020-02, 2021-06); `month_from: performance_table` (§4). Global
+  Alternative Energy is the renamed Global Energy Transition (not the Global Energy fund already tracked).
+- **Sarasin:** FE fundinfo links `documents.feprecisionplus.com/factsheet/sar/fs/factsheet---<slug>_<isin>rb.pdf`
+  from Sarasin's fund pages. AgriSar is now Sarasin Food & Agriculture Opportunities; Multi Asset Defensive is
+  the former GlobalSar Income; Dynamic GBP and USD are separate unit trusts; Thematic Global Real Estate has no
+  F class sheet (P Acc used).
+- **Vanguard (IE):** `fund-docs.vanguard.com/<Fund>_<port>_EUR_EN_INT_IRISH_UK.pdf`, linked from vanguard.co.uk.
+- **iShares UCITS:** the $ Treasury 7-10yr sheet's file name starts `csbgu0-`, not the ticker (a guessed
+  `cbu0-` link returns HTML). STOXX World Equity Multifactor: the UK page links the EUR hedged class; use `ifsw-`.
+  Index Linked Gilt Index Fund (UK) H Acc: its full text misdates as April 2016, the masthead gives October.
+- **Credo:** dated `credogroup.com/content/factsheet/globalequity-mdd-{yyyy}{mm}.pdf` (one MDD, all classes).
+- **Janus Henderson UK OEICs:** `cdn.janushenderson.com/webdocs/<entity>_<ISIN>_MAR191_M_{dd}{mm}{yyyy}_XX(EN-GB).pdf`
+  (www.'s robots.txt disallows the docId links). Only the latest month stays online.
+- **Denker Global Equity** (underlying of OMGB Sanlam Global Best Ideas; the fund's former name):
+  `denkercapital.com/wp-content/uploads/Denker-Global-Equity.pdf`.
+- **No public source:** Pictet (am.pictet.com blocks all automated requests, CloudFront 403), Invesco
+  (country/investor gate), JPM liquidity funds (`jp.techrules.com` returns an empty file; its robots.txt bars AI
+  crawlers), GAM (monthly sheets only in its document app; robots.txt disallows PDFs).
+- **Ninety One GSF** (3 new funds): ninetyone.com answered **403 even in the browser** on 1 Dec 2026; the links
+  follow the existing GSF pattern but are unverified. The other Ninety One funds were collected on 18 and 23 Nov.
+
 Sources found on 20 Oct 2026 for the 45 funds added from Linka's folders:
 
 - **Franklin Templeton (FTIF, I (acc) USD, ZA edition MDD):** `franklintempleton.co.za/download/en-za/factsheet/<document id>/Factsheet-<Fund>-I(acc)USD-<code>-J-FF-ZA-en-GB.PDF`.
@@ -337,6 +378,9 @@ Sasfin → Otto1890 was confirmed this way; the others need an ISIN on file that
 | Old Mutual RAFI All World Index Fund | Old Mutual RAFI Select Global Index Feeder Fund (not yet confirmed by the owner) |
 | Fairtree Flexible Income Fund | Fairtree FR Income Plus Fund (ex Fairtree Flexible Income Plus Prescient, ex MET Income Plus) |
 | Flagship IP Flexible Value / Worldwide Flexible / Worldwide Flexible FoF | Flagship FR Flexible Value Fund / FR Worldwide Flexible Feeder Fund / FR Worldwide Flexible Fund of Funds |
+| Sarasin AgriSar (row named "Sarasin Food & Agriculture Opportunities Fund (AgriSar)") | Sarasin Food & Agriculture Opportunities Fund (renamed 16 Jun 2014) |
+| OMGB Sanlam Global Best Ideas (underlying) | Denker Global Equity Fund (ex Sanlam Global Best Ideas) |
+| Ashburton Dollar / Sterling / Euro Asset Management | … Asset Management Feeder Fund |
 
 ### Fund managers (owner's request, 20 Oct 2026)
 
@@ -448,6 +492,11 @@ through them one by one:
   - Discovery benchmarks run together without spaces;
   - a few long composite benchmarks stop where the MDD mixes in text from another column.
 - **Folder and name mismatches** for the owner and Linka: `# TO DO LIST\Folder and tracker fixes.xlsx` (§4).
+- **From the 1 Dec 2026 additions:** confirm the underlying of OMGB Sarasin CI Income, and what the three
+  mirrors whose underlying closed now hold (Emerging Market Bond, Jupiter Merlin International Balanced, VAM Mid
+  Cap Growth); the mirrors' share classes (Ashburton D, BGF Global Allocation A2 Hedged EUR, Fidelity European
+  Growth A-EUR were chosen); the EUR Hedged class ISIN of Janus Henderson Multi-Asset Absolute Return; whether
+  Ninety One's 403 lifts (3 new GSF funds unverified); Credo Equity vs Credo Global Equity folders (to-do row 53).
 - **Old files:** if `2026 - 09\Marriott Core Income.pdf` exists from an early run, it is the August sheet
   and should be moved.
 
@@ -473,6 +522,18 @@ through them one by one:
 - Read `docs/sa-factsheet-scraping-guide.md` §6–7, on reading tables by word position and the checks.
 
 ## 10. Learning log (newest first; add a line after every scan or change)
+
+- **2026-12-01, 63 funds added** (owner's Morningstar list of 71; 2 already tracked, 4 share classes folded
+  into their fund's row; decisions in §3, sources in §5). Funds identified with the Morningstar connector (legal
+  name, firm, domicile; it gives no ISINs). Sources found by four research agents, then tested here: on the
+  real config, 44 filed October 2026 into a scratch folder (name and month checks pass); 14 No source; 3 Ninety
+  One GSF got 403; 2 quarterly with nothing due. Code: `month_from: performance_table` (Schroders sheets
+  with no date), dd.mm.yy month-end dates in the masthead (Fidelity), links from embedded page data
+  (Ashburton). Re-dating all 706 existing MDDs with the new reader changed none. **Mistake caught again:**
+  a `\b` written from a shell heredoc became a backspace in collector.py; found by testing, removed, and the
+  file checked for control characters. Created 5 manager folders (Alquity, GAM, Pictet, Sarasin & Partners,
+  Vanguard), 61 fund folders and 63 `MDDs` folders. To-do row 53: Credo Equity vs Credo Global Equity. 337
+  funds; tests 53.
 
 - **2026-12-01, fund folders renamed in Linka's share:** the 30 Nov run had 11 "Fund folder missing": the
   manager folder "Franklin Templeton" is now "Franklin Templeton (Brandywine)" (4 funds) and Southern Cross's

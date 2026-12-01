@@ -108,6 +108,12 @@ class ScraperLinkTest(unittest.TestCase):
                                  "https://example.com/docs/fund-factsheet.pdf"])
         # a fund-specific pattern that matches nothing must not fall back to other PDFs on the page
         self.assertEqual(find_matching_links(html, "https://example.com/fund", "abax-absolute-2026-09", fallback=False), [])
+        # links only in embedded page data (escaped JSON), as on Ashburton's Next.js listing
+        data = ('<script>self.__next_f.push([1,"{\\"downloadUrl\\":\\"/api/assets/AB-12/'
+                'DollarAssetManagementFeederFund_D_October_2026_JE00B5WD1T76.pdf\\"}"])</script>' + html)
+        self.assertEqual(find_matching_links(data, "https://example.com/x", r"DollarAsset.*_D_.*JE00B5WD1T76\.pdf",
+                                             fallback=False),
+                         ["https://example.com/api/assets/AB-12/DollarAssetManagementFeederFund_D_October_2026_JE00B5WD1T76.pdf"])
 
 
 class RegistryTest(unittest.TestCase):
@@ -254,6 +260,23 @@ class CollectorTest(unittest.TestCase):
             self.assertIn("inception day not printed", ws.cell(row=2, column=ws.max_column).value)
             self.assertIsNone(ws["E3"].value)
             self.assertIn("781.34 USD", ws.cell(row=3, column=ws.max_column).value)
+
+    def test_month_from_discrete_yearly_table(self):
+        from fund_allocator.collector import performance_table_month
+        text = ("Oct 16Oct 17 Oct 18Oct 19Oct 20Oct 21 Oct 22Oct 23Oct 24Oct 25\nDiscrete yearly\n"
+                "- Oct - Oct - Oct - Oct - Oct - Oct - Oct - Oct - Oct - Oct\n"
+                "performance (%) Please refer to the Source and ratings\n17 18 19 20 21 22 23 24 25 26\n"
+                "information section for details on the icons\nShare class (Net) - - - - 39,6 -20,3 -22,1 3,2 16,6 -5,6")
+        self.assertEqual(performance_table_month(text, date(2026, 12, 1)), "2026 - 10")
+        self.assertIsNone(performance_table_month(text, date(2026, 10, 15)))  # October hasn't ended yet
+        self.assertIsNone(performance_table_month("no performance table here"))
+
+    def test_masthead_two_digit_year(self):
+        from fund_allocator.collector import masthead_month
+        today = date(2026, 12, 1)
+        self.assertEqual(masthead_month("FIDELITY FUNDS Euro 50 Index Fund A-ACC-Euro 31.10.26 Monthly Factsheet",
+                                        today), "2026 - 10")
+        self.assertIsNone(masthead_month("Version 1.2.10 of the template", today))  # not a month-end
 
     def test_aum_and_inception_parsing(self):
         from fund_allocator.facts import aum_amount, inception_date
