@@ -1173,25 +1173,25 @@ funds:
   - https://wealth.momentum.co.za/investments/factsheets/stanlib-multi-asset-growth-fund-(b1).pdf
   ignore_robots: true
 - name: "Templeton Emerging Markets Fund"
-  fund_manager: "Franklin Templeton"
+  fund_manager: "Franklin Templeton (Brandywine)"
   fund_folder: "Templeton Emerging Markets Fund"
   isin: LU0195951610
   url: 'https://www.franklintempleton.co.za/download/en-za/factsheet/02536407-7261-423f-8610-f90326b511da/Factsheet-TempletonEmergingMarketsFund-I(acc)USD-250-J-FF-ZA-en-GB.PDF'
   note: FTIF I (acc) USD; monthly ZA edition MDD from franklintempleton.co.za (the document link stays the same each month).
 - name: "Templeton Emerging Markets Smaller Companies Fund"
-  fund_manager: "Franklin Templeton"
+  fund_manager: "Franklin Templeton (Brandywine)"
   fund_folder: "Templeton Emerging Markets Smaller Companies Fund"
   isin: LU0300738944
   url: 'https://www.franklintempleton.co.za/download/en-za/factsheet/0f181f35-543e-4b78-9dc6-4d5cd6a79532/Factsheet-TempletonEmergingMarketsSmallerCompaniesFund-I(acc)USD-11615-J-FF-ZA-en-GB.PDF'
   note: FTIF I (acc) USD; monthly ZA edition MDD from franklintempleton.co.za (the document link stays the same each month).
 - name: "Franklin Technology Fund"
-  fund_manager: "Franklin Templeton"
+  fund_manager: "Franklin Templeton (Brandywine)"
   fund_folder: "Franklin Technology Fund"
   isin: LU0626261944
   url: 'https://www.franklintempleton.co.za/download/en-za/factsheet/942e54c0-672f-4df1-9987-75aae4c9f69b/Factsheet-FranklinTechnologyFund-I(acc)USD-4916-J-FF-ZA-en-GB.PDF'
   note: FTIF I (acc) USD; monthly ZA edition MDD from franklintempleton.co.za (the document link stays the same each month).
 - name: "Franklin US Opportunities Fund"
-  fund_manager: "Franklin Templeton"
+  fund_manager: "Franklin Templeton (Brandywine)"
   fund_folder: "Franklin US Opportunites Fund"
   isin: LU0195948665
   url: 'https://www.franklintempleton.co.za/download/en-za/factsheet/3776f3fd-91d1-4c57-9146-2fa30caddcfb/Factsheet-FranklinUSOpportunitiesFund-I(acc)USD-4913-J-FF-ZA-en-GB.PDF'
@@ -1475,7 +1475,7 @@ funds:
   - Schroder International Selection Fund QEP Global Core
 - name: "Southern Cross Market Neutral Fund"
   fund_manager: "Southern Cross Capital"
-  fund_folder: "Southern Cross Market Neutral"
+  fund_folder: "Southern Cross NCIS Market Neutral RHF"
   url: 'https://www.novarecis.co.za/docs/mdd/SouthernCross-NCIS-Market-Neutral-RHF-MDD.pdf'
   lag_days: 50
   note: 'SouthernCross NCIS Market Neutral RHF A1 MDD from Novare CIS (stable link); the manager''s own site is stale.'

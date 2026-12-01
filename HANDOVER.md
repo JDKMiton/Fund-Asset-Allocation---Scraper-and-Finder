@@ -474,6 +474,11 @@ through them one by one:
 
 ## 10. Learning log (newest first; add a line after every scan or change)
 
+- **2026-12-01, fund folders renamed in Linka's share:** the 30 Nov run had 11 "Fund folder missing": the
+  manager folder "Franklin Templeton" is now "Franklin Templeton (Brandywine)" (4 funds) and Southern Cross's
+  fund folder is now "Southern Cross NCIS Market Neutral RHF". Config updated; all 274 fund folders resolve.
+  Neither was marked Done in the to-do list (all 52 rows still Open).
+
 - **2026-11-10, runs at 11:49 and 12:14** (both exit 0): Prescient China Balanced filed the SA feeder's
   September MDD; MitonOptimal International Managed Flexible filed September (MitonOptimal AUM R35.9m
   shown). September 264 of 274 Collected, 5 Pending, 5 Late (unchanged list).
