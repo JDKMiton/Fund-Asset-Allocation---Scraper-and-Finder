@@ -523,6 +523,14 @@ through them one by one:
 
 ## 10. Learning log (newest first; add a line after every scan or change)
 
+- **2026-12-02, run started by hand** (owner; 14:18 to 14:54, exit 0): October 290 of 337 Collected (the 63 new
+  funds included), every collected row copied to its fund folder; 18 Late, 2 Pending, 13 Quarterly, 14 No source;
+  November nothing yet. **ninetyone.com now answers 403 to every request, browser included, for all 20 Ninety
+  One funds** (October was collected on 18 and 23 Nov). November onwards needs the block to lift or another
+  source (platform copies for the SA funds); not bypassed. The other Not found (Rezco, Peregrine, PPS Global
+  Equity, Coherent, Steyn) are November links not posted yet. Reissued 6, Stale copy 2 (1NVEST, Curate
+  Enhanced Yield, as before).
+
 - **2026-12-01, 63 funds added** (owner's Morningstar list of 71; 2 already tracked, 4 share classes folded
   into their fund's row; decisions in §3, sources in §5). Funds identified with the Morningstar connector (legal
   name, firm, domicile; it gives no ISINs). Sources found by four research agents, then tested here: on the
