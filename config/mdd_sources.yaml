@@ -179,6 +179,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-opportunity-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-opportunity-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Opportunity%20Fund%20-%20H.pdf
 - name: Ninety One Global Franchise Feeder
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Global Franchise Feeder"
@@ -187,6 +189,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-global-franchise-feeder-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-franchise-feeder-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Global%20Franchise%20Feeder%20Fund%20-%20H.pdf
 - name: Ninety One Managed Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Managed"
@@ -194,6 +198,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-managed-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-managed-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Managed%20Fund%20-%20H.pdf
 - name: Ninety One Cautious Managed
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Cautious Managed"
@@ -201,6 +207,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-cautious-managed-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-cautious-managed-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Cautious%20Managed%20Fund%20-%20H.pdf
 - name: Ninety One Equity
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Equity"
@@ -208,6 +216,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-equity-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-equity-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Equity%20Fund%20-%20H.pdf
 - name: Ninety One Diversified Income
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Diversified Income"
@@ -215,6 +225,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-diversified-income-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-diversified-income-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Diversified%20Income%20Fund%20-%20H.pdf
 - name: Ninety One Global Strategic Managed Feeder Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Global Strategic Managed Feeder Fund"
@@ -223,6 +235,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-global-strategic-managed-feeder-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-strategic-managed-feeder-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Global%20Strategic%20Managed%20Feeder%20Fund%20-%20H.pdf
 - name: Ninety One Global Multi Asset Income Feeder Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Global Multi Asset Income Feeder Fund"
@@ -231,13 +245,16 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-global-managed-income-feeder-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-managed-income-feeder-fund-(h).pdf
 - name: Ninety One Money Market Expense Account
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Money Market Expense Account"
   url: https://ninetyone.com/-/media/documents/factsheet/91-sa-ut-money-market-fund-a-zar-factsheet.pdf
+  note: Backup (Dec 2026) is Momentum's R class sheet of Ninety One Money Market Fund; the A class is only on ninetyone.com.
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-money-market-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-money-market-fund-(r).pdf
 - name: Ninety One Commodity Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Commodity Fund"
@@ -245,6 +262,7 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-commodity-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-commodity-fund-(h).pdf
 - name: Ninety One STeFI Plus Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One STeFI Plus Fund"
@@ -252,6 +270,7 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-stefi-plus-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-stefi-plus-fund-(h).pdf
 - name: Ninety One Value
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Value"
@@ -259,6 +278,8 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-value-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-value-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Value%20Fund%20-%20H.pdf
 - name: Ninety One Property Equity
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Property Equity"
@@ -266,10 +287,14 @@ funds:
   browser: true
   urls:  # backup: Ninety One A-class MDD
   - https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-property-equity-fund-a-zar-mdd.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-property-equity-fund-(h).pdf
+  - https://ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20Property%20Equity%20Fund%20-%20H.pdf
 - name: Ninety One Global Diversified Income Fund
   fund_manager: "Ninety One"
   fund_folder: "Ninety One Global Diversified Income Fund"
   url: https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-ut-global-diversified-income-feeder-fund-h-zar-mdd.pdf
+  urls:  # backup since ninetyone.com answers 403 (Dec 2026)
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-diversified-income-feeder-fund-(h).pdf
   browser: true
 - name: Nedgroup Investments Core Guarded [Taquanta]
   fund_manager: "Nedgroup"
@@ -1773,16 +1798,18 @@ funds:
   isin: GG00BN4N0C79
   browser: true
   url: https://ninetyone.com/-/media/documents/minimum-disclosure-document/91-sa-gsy-global-focused-fund-a-usd-mdd.pdf
-  note: Added 9 Nov 2026 at the owner's request. Ninety One Premier Funds PCC (Guernsey), not GSF; 'A' shares USD, SA MDD.
+  note: Added 9 Nov 2026 at the owner's request. Ninety One Premier Funds PCC (Guernsey), not GSF; 'A' shares USD, SA MDD. No backup found (2 Dec 2026), as ninetyone.com answers 403 since 1 Dec 2026 and no Momentum, PPS or Discovery copy was found.
 - name: Ninety One GSF Asia Pacific Franchise Fund
   fund_manager: Ninety One
   fund_folder: Ninety One GSF Asia Pacific Franchise Fund
   isin: LU1734074674
   browser: true
   url: https://ninetyone.com/-/media/documents/factsheet/91-gsf-asia-pacific-franchise-fund-a-usd-factsheet-en.pdf
+  urls:  # backup since ninetyone.com answers 403 (Dec 2026)
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-strategy-fund-asia-pacific-franchise-fund-i-acc-usd.pdf
   doc_names:
   - Asia Pacific Franchise Fund
-  note: Added 9 Nov 2026 at the owner's request. 'A' Acc USD (an SA edition exists only for the I class).
+  note: Added 9 Nov 2026 at the owner's request. 'A' Acc USD (an SA edition exists only for the I class). Backup (Dec 2026) is Momentum's I Acc USD sheet (LU1734074757), same portfolio.
 - name: STANLIB Global Balanced Cautious Fund
   fund_manager: Stanlib
   fund_folder: STANLIB Global Balanced Cautious Fund
@@ -2066,7 +2093,7 @@ funds:
   - https://ninetyone.com/-/media/documents/factsheet/91-gsf-asia-pacific-equity-opportunities-fund-i-usd-factsheet-en.pdf
   - https://ninetyone.com/-/media/documents/factsheet/91-gsf-asia-pacific-equity-opportunities-fund-a-usd-factsheet-en.pdf
   browser: true
-  note: 'Morningstar F00000MIRJ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  note: 'Morningstar F00000MIRJ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov). No backup found (2 Dec 2026), as ninetyone.com answers 403 since 1 Dec 2026 and no Momentum, PPS or Discovery copy was found.'
   doc_names:
   - Asia Pacific Equity Opportunities Fund
 - name: Ninety One GSF Global Gold Fund
@@ -2076,8 +2103,9 @@ funds:
   urls:
   - https://ninetyone.com/-/media/documents/factsheet/91-gsf-global-gold-fund-i-usd-factsheet-en.pdf
   - https://ninetyone.com/-/media/documents/factsheet/91-gsf-global-gold-fund-a-usd-factsheet-en.pdf
+  - https://wealth.momentum.co.za/investments/factsheets/ninety-one-global-strategy-fund-global-gold-fund-i-acc-usd.pdf
   browser: true
-  note: 'Morningstar F000000LJQ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  note: 'Morningstar F000000LJQ. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov). Backup (Dec 2026) is Momentum''s I Acc USD sheet, the class held.'
   doc_names:
   - Global Gold Fund
 - name: Ninety One GSF Target Return Bond Fund
@@ -2086,7 +2114,7 @@ funds:
   isin: LU0345761810
   url: https://ninetyone.com/-/media/documents/factsheet/91-gsf-target-return-bond-fund-a-usd-factsheet-en.pdf
   browser: true
-  note: 'Morningstar FOGBR05JYO. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov).'
+  note: 'Morningstar FOGBR05JYO. Link follows the existing Ninety One GSF pattern but wasn''t verified: ninetyone.com answered 403 on 1 Dec 2026 (the existing Ninety One funds worked on 18 and 23 Nov). No backup found (2 Dec 2026), as ninetyone.com answers 403 since 1 Dec 2026 and no Momentum, PPS or Discovery copy was found.'
   doc_names:
   - Target Return Bond Fund
 - name: Sarasin Food & Agriculture Opportunities Fund (AgriSar)

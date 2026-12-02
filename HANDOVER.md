@@ -195,6 +195,29 @@ Name not checked (the PDF has no text layer), No source.
 - **Ninety One:** bot-protected; needs the browser (`browser: true`). The main source is the H-class
   fact sheet (the class held); the backup is the A-class MDD
   `…/minimum-disclosure-document/91-sa-ut-<fund>-a-zar-mdd.pdf`. H-class MDD URLs don't exist (404).
+  **Since 1 Dec 2026 ninetyone.com answers 403 to everything** (a Cloudflare "verify you are human"
+  challenge, even for robots.txt); not bypassed. Platform backups added after the Ninety One links (2 Dec 2026):
+  - **Momentum** `wealth.momentum.co.za/investments/factsheets/ninety-one-<fund>-fund-(h).pdf`: the same H-class
+    fact sheet, October 2026 on 2 Dec, for all 13 SA funds except Money Market (only `…-money-market-fund-(r).pdf`,
+    the R class; the A class held is on ninetyone.com only). Global Multi Asset Income uses
+    `…-global-managed-income-feeder-fund-(h)`, Global Diversified Income `…-global-diversified-income-feeder-fund-(h)`.
+    The Momentum A-class copies are stale (Opportunity July, Equity February 2026); not used.
+  - **PPS** `ppsisecure.co.za/SecureDocuments/FundFactSheets/Ninety%20One%20<Fund>%20Fund%20-%20H.pdf`: second
+    backup for Opportunity, Global Franchise Feeder, Managed, Cautious Managed, Equity, Diversified Income,
+    Global Strategic Managed Feeder, Value, Property Equity (October 2026). PPS has no Global Managed Income,
+    Commodity, STeFI Plus, Global Diversified Income or Money Market copy.
+  - **GSF on Momentum:** `…/ninety-one-global-strategy-fund-<fund>-fund-i-acc-usd.pdf` for Asia Pacific
+    Franchise (I Acc LU1734074757; the A Acc class held isn't there) and Global Gold (I Acc LU0345780448, the
+    class held; `…-global-gold-fund-(a)-inc.pdf` also exists). Slugs are irregular (Global Franchise is
+    `…-global-franchise-i-acc,-accumulating.pdf`).
+  - **No backup:** Global Focused (Guernsey PCC), GSF Asia Pacific Equity Opportunities, GSF Target Return
+    Bond. Tried Momentum slugs, PPS, Discovery documvest by every ISIN (404), finanzfluss.de (404), web search.
+    Allan Gray's platform store disallows `Ninety*` in robots.txt. HSBC HK (`hfi.hsbc.com.hk`) hosts some GSF
+    sheets but its robots.txt answers AccessDenied, and fundslibrary.co.uk links carry a user token; not used.
+  - Momentum's `/investments/factsheets/` answers with a public S3 listing (it also holds dated copies like
+    `<slug>-2023-12-31.pdf`). Paging through it to find slugs was refused by Claude's permission check on
+    2 Dec 2026; ask the owner before using the listing.
+  - With `browser: true` the backups are fetched in the browser too; that works (tested 2 Dec 2026).
 - **Sanlam Collective Investments (Amplify, Denker, Catalyst and others):** `sanlam_fund` reads Sanlam's
   fact-sheet API (FundPress links, current only).
   - **Its link for Amplify SCI Diversified Income served the Active Equity sheet**, so that fund uses
@@ -306,6 +329,7 @@ Sources found on 1 Dec 2026 for the 63 funds from the owner's Morningstar list:
   crawlers), GAM (monthly sheets only in its document app; robots.txt disallows PDFs).
 - **Ninety One GSF** (3 new funds): ninetyone.com answered **403 even in the browser** on 1 Dec 2026; the links
   follow the existing GSF pattern but are unverified. The other Ninety One funds were collected on 18 and 23 Nov.
+  Global Gold has had a Momentum backup since 2 Dec 2026; the other two have none (see the Ninety One note above).
 
 Sources found on 20 Oct 2026 for the 45 funds added from Linka's folders:
 
@@ -492,6 +516,10 @@ through them one by one:
   - Discovery benchmarks run together without spaces;
   - a few long composite benchmarks stop where the MDD mixes in text from another column.
 - **Folder and name mismatches** for the owner and Linka: `# TO DO LIST\Folder and tracker fixes.xlsx` (§4).
+- **Ninety One 403 (since 1 Dec 2026):** 16 of the 19 funds on ninetyone.com now have platform backups (§5).
+  Global Focused, GSF Asia Pacific Equity Opportunities and GSF Target Return Bond have none, so they stay
+  Not found until the block lifts or the owner finds a source. Money Market's backup is the R class and Asia
+  Pacific Franchise's the I Acc class (the tracker still shows the ISIN on file).
 - **From the 1 Dec 2026 additions:** confirm the underlying of OMGB Sarasin CI Income, and what the three
   mirrors whose underlying closed now hold (Emerging Market Bond, Jupiter Merlin International Balanced, VAM Mid
   Cap Growth); the mirrors' share classes (Ashburton D, BGF Global Allocation A2 Hedged EUR, Fidelity European
@@ -522,6 +550,15 @@ through them one by one:
 - Read `docs/sa-factsheet-scraping-guide.md` §6–7, on reading tables by word position and the checks.
 
 ## 10. Learning log (newest first; add a line after every scan or change)
+
+- **2026-12-02, backups for the Ninety One funds** (ninetyone.com 403, §5): Momentum H-class copies added for 13
+  SA funds, the R class for Money Market, I Acc sheets for GSF Asia Pacific Franchise and Global Gold; PPS H-class
+  copies as a second backup for 9 SA funds. Tested into a scratch folder: all 16 filed October 2026 from Momentum
+  with ninetyone.com refusing (name and month checks pass), and the 9 PPS copies filed October on their own.
+  No backup for Global Focused, GSF Asia Pacific Equity Opportunities, GSF Target Return Bond (reasons in §5 and
+  the config notes). Robots.txt: discovery.co.za allows `/invest-public/`; Momentum's and ppsisecure's
+  robots.txt are 404 (allowed). The task named 20 funds; 19 use ninetyone.com (Sterling Money, US Dollar Money,
+  UK Alpha come from Discovery). Tests 53.
 
 - **2026-12-02, run started by hand** (owner; 14:18 to 14:54, exit 0): October 290 of 337 Collected (the 63 new
   funds included), every collected row copied to its fund folder; 18 Late, 2 Pending, 13 Quarterly, 14 No source;
